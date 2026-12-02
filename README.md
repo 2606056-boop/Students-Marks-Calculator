@@ -1,2 +1,2 @@
-# Students--Marks-Calculator
+# Students-Marks-Calculator
 My first GitHub project 
